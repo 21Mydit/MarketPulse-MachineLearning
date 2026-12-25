@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+html, body, .stApp, .stApp p, .stApp label, h1, h2, h3, button, input {font-family:'Plus Jakarta Sans',sans-serif;}
+.stApp {background:radial-gradient(circle at 85% 0%,#13264d 0%,#0A1022 45%);}
+[data-testid="stSidebar"] {background:#0D152B;border-right:1px solid #1E2A4A;}
+[data-testid="stSidebar"] [role="radiogroup"] label {width:100%;padding:.6rem .8rem;border-radius:12px;transition:.25s;}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {background:#17244a;transform:translateX(3px);}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {background:linear-gradient(90deg,#2563EB55,#22D3EE22);}
+.brand {font-size:1.6rem;font-weight:800;margin-bottom:1rem;}
+.brand em {font-style:normal;color:#22D3EE;}
+.hero {padding:1.4rem 1.6rem;border-radius:20px;margin-bottom:1.2rem;background:linear-gradient(120deg,#1D4ED8,#0E7490);box-shadow:0 12px 32px #0006;animation:rise .5s ease;}
+.hero h1 {margin:0;padding:0;font-size:1.8rem;color:white;}
+.hero p {margin:.3rem 0 0;color:#DBEAFE;}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin-bottom:1rem;animation:rise .6s ease;}
+.card {background:#111B35;border:1px solid #22325C;border-radius:16px;padding:1rem 1.2rem;box-shadow:0 8px 24px #0004;transition:.25s;}
+.card:hover {transform:translateY(-3px);border-color:#22D3EE;}
+.card span {display:block;color:#94A3B8;font-size:.85rem;}
+.card b {font-size:1.5rem;}
+.price {text-align:center;padding:1.6rem;margin:1rem 0;border-radius:22px;border:1px solid #22D3EE;background:#0E1A38;box-shadow:0 0 40px #22D3EE33;animation:rise .5s ease;}
+.price span {display:block;color:#94A3B8;}
+.price b {font-size:clamp(2.2rem,7vw,4rem);color:#22D3EE;}
+[data-testid="stPlotlyChart"] {background:#111B3599;border-radius:16px;padding:.5rem;}
+.stButton button, .stDownloadButton button {border-radius:12px;transition:.25s;}
+@keyframes rise {from {opacity:0;transform:translateY(10px);} to {opacity:1;transform:none;}}
+@media (max-width:640px) {.hero h1 {font-size:1.35rem;} .block-container {padding-left:1rem;padding-right:1rem;}}

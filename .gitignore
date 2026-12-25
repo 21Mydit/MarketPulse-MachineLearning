@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Rahasia
+.env
+.streamlit/secrets.toml
+
+# IDE dan OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Catatan: data/ dan models/ SENGAJA di-commit agar deployment berjalan.
