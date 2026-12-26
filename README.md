@@ -24,7 +24,7 @@
 
 ---
 
-## 01. 📌 Deskripsi Proyek
+## 📌 Deskripsi Proyek
 
 **MarketPulse** merupakan aplikasi berbasis Machine Learning yang dirancang untuk memprediksi harga rumah dan properti berdasarkan berbagai karakteristik hunian.
 
@@ -40,7 +40,7 @@ Melalui aplikasi berbasis web yang dikembangkan menggunakan Streamlit, pengguna 
 4. Mengevaluasi performa model menggunakan metrik regresi.
 5. Mengimplementasikan model ke dalam aplikasi web interaktif.
 
-## 02. ✨ Fitur Utama
+## ✨ Fitur Utama
 
 | Fitur | Deskripsi |
 |:---|:---|
@@ -52,7 +52,7 @@ Melalui aplikasi berbasis web yang dikembangkan menggunakan Streamlit, pengguna 
 | 🏠 Prediksi Properti | Memungkinkan pengguna memasukkan karakteristik rumah untuk mendapatkan estimasi harga. |
 | ✅ Validasi Input | Memeriksa kesesuaian data sebelum proses prediksi. |
 
-## 03. 🧠 Metode Machine Learning
+## 🧠 Metode Machine Learning
 
 MarketPulse mengimplementasikan dua model regresi utama.
 
@@ -114,7 +114,7 @@ Proses optimasi hyperparameter menggunakan:
 | Jenis Masalah | Regresi | Regresi |
 | Output | Estimasi harga | Estimasi harga |
 
-## 04. ⚙️ Teknologi yang Digunakan
+## ⚙️ Teknologi yang Digunakan
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,git,github,vscode" alt="Technology Stack">
@@ -132,7 +132,7 @@ Proses optimasi hyperparameter menggunakan:
 | Streamlit | Pengembangan aplikasi web |
 | Joblib | Penyimpanan dan pemuatan model |
 
-## 05. 📂 Struktur Proyek
+## 📂 Struktur Proyek
 
 ```text
 MarketPulse-MachineLearning/
@@ -161,7 +161,7 @@ MarketPulse-MachineLearning/
 
 *Catatan: Struktur di atas merupakan gambaran komponen utama proyek. Sesuaikan dengan file yang benar-benar tersedia di repository.*
 
-## 06. 📊 Evaluasi Model
+## 📊 Evaluasi Model
 
 Untuk mengukur kemampuan model dalam memprediksi harga properti, MarketPulse menggunakan beberapa metrik evaluasi regresi:
 
@@ -173,63 +173,7 @@ Untuk mengukur kemampuan model dalam memprediksi harga properti, MarketPulse men
 
 Hasil evaluasi disimpan dalam `models/report.json` dan dapat digunakan untuk membandingkan performa Neural Network dan XGBoost.
 
-## 07. 🛠️ Instalasi dan Menjalankan Aplikasi
-
-### 1. Clone Repository
-
-```bash
-git clone https://github.com/21Mydit/MarketPulse-MachineLearning.git
-```
-
-### 2. Masuk ke Direktori Proyek
-
-```bash
-cd MarketPulse-MachineLearning
-```
-
-### 3. Buat Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Aktifkan environment pada Windows:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### 4. Instalasi Dependencies
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### 5. Jalankan Aplikasi
-
-```bash
-python -m streamlit run app.py
-```
-
-Aplikasi dapat diakses melalui browser:
-
-```text
-http://localhost:8501
-```
-
-## 08. 🔄 Pelatihan Model
-
-Untuk melakukan pelatihan ulang model, jalankan:
-
-```bash
-python -m src.train_model
-```
-
-Proses pelatihan akan menjalankan Neural Network dan XGBoost, melakukan evaluasi, serta menyimpan artefak model ke dalam direktori `models/`.
-
-Pastikan dataset dan seluruh dependensi tersedia sebelum menjalankan proses pelatihan.
-
-## 09. 🌐 Deployment
+## 🌐 Deployment
 
 MarketPulse telah diimplementasikan sebagai aplikasi web menggunakan **Streamlit Community Cloud**.
 
@@ -241,7 +185,7 @@ MarketPulse telah diimplementasikan sebagai aplikasi web menggunakan **Streamlit
 
 Pengguna dapat mengakses aplikasi secara online tanpa perlu melakukan instalasi Python maupun library Machine Learning secara lokal.
 
-## 10. 🔮 Pengembangan Selanjutnya
+## 🔮 Pengembangan Selanjutnya
 
 Beberapa pengembangan yang berpotensi diterapkan pada MarketPulse:
 
