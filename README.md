@@ -212,9 +212,18 @@ Beberapa pengembangan yang berpotensi diterapkan pada MarketPulse:
 
 ---
 
+## 👨‍💻 Identitas Pengembang
+
+| Keterangan | Informasi |
+|:---|:---|
+| **Nama** | RADITYA PUTRA WIDIARSO |
+| **NIM** | 202510370110208 |
+| **Mata Kuliah** | Machine Learning |
+| **Program Studi** | Informatika |
+| **Universitas** | Universitas Muhammadiyah Malang |
+
 <p align="center">
-  <h3>🏡 MarketPulse</h3>
-  <strong>Turning Property Data into Smarter Price Predictions.</strong>
+  <strong>Proyek Ujian Akhir Praktikum (UAP) Machine Learning</strong>
   <br>
-  <sub>Dikembangkan sebagai proyek Ujian Akhir Praktikum Machine Learning.</sub>
+  <sub>Universitas Muhammadiyah Malang</sub>
 </p>
